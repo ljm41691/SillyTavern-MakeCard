@@ -1,0 +1,11 @@
+{
+    "display_name": "Make Card",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "",
+    "version": "1.0.0",
+    "homePage": "https://github.com/ljm41691/SillyTavern-MakeCard"
+}
